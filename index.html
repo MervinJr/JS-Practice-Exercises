@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Exercise</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="onLoadFunction()"> <!--When the page is fully loaded it will call the onLoadFunction function-->
+    <header>
+        <h1>the header</h1>
+    </header>
+
+    <!--When the mouse hovers over the 1st paragraph it will call the onMouseOverFunction function-->
+    <p onmouseover="onMouseOverFunction()" id="first">
+        the paragraph
+    </p>
+
+    <!--When the mouse double clicks on the 2nd paragraph it will call the onDblClickFunction function-->
+    <p ondblclick="onDblClickFunction()" id="second">
+        tje paragraph
+    </p>
+
+    <!--The 3rd paragraph doesn't have an event attribute-->
+    <p id="third">
+        tke paragraph
+    </p>
+
+    <!--When the mouse wheel is moved while the cursor is hovering over the 4th paragraph it will call the onWheelFunction function-->
+    <p onwheel="onWheelFunction()"id="fourth">
+        tle paragraph
+    </p>
+
+    <script>
+        function onLoadFunction () { //sends out an alert when called (number 1)
+            alert("Welcome to my page!");
+        }
+
+        function onMouseOverFunction () { //changes the background color of the first and third paragraphs with IDs "first" and "third" respectively (number 2 & 3)
+            first.style.backgroundColor = "lightblue";
+            third.style.backgroundColor = "aquamarine";
+        }
+
+        function onDblClickFunction () { //sends out an alert when called (number 4)
+            alert("You double clicked the 2nd paragraph!");
+        }
+
+        function onWheelFunction () { //sends out an alert and changes the font of the fourth paragraph with the ID "fourth" (number 5)
+            alert("You scrolled on the 4th paragraph so it decided to change font..?");
+            fourth.style.fontFamily = "'Times New Roman', Times, serif";
+        }
+    </script>
+</body>
+</html>
